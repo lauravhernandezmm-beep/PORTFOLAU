@@ -17,3 +17,6 @@ html[data-theme=dark]{color-scheme:dark;background:#19141b}html[data-theme=dark]
 .signs-overview .project-card .cover,.marketing-overview .project-card .cover{flex:1;min-height:120px;width:100%;height:auto}
 .signs-overview .project-card h2,.marketing-overview .project-card h2{flex:none;font-size:32px;line-height:1.15;min-height:74px;margin:0;overflow-wrap:break-word}
 }
+
+/* Mobile project back button: hide while scrolling down, reveal while scrolling up. */
+@media(max-width:1024px){.detail-close.back-floating{position:fixed;top:var(--back-fixed-top,24px);right:var(--back-fixed-right,20px);z-index:1000;margin:0;transition:transform .18s ease,opacity .18s ease,background .2s;will-change:transform,opacity}.detail-close.back-hidden{transform:translateY(calc(-100% - 28px));opacity:0;pointer-events:none}}
