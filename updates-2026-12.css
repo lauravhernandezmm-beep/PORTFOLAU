@@ -1,0 +1,82 @@
+/* ===== Actualización diciembre 2026: Skills "I'm good at", UI/Web Design (ZAPS), formulario ===== */
+
+/* ---------- SKILLS · I'm good at… ---------- */
+.good-at{order:3;flex:none;background:#fff;border-radius:20px;box-shadow:0 5px 0 #0004;padding:22px 30px 26px;text-align:center}
+.good-at h2{margin:0 0 16px;font-size:26px;font-weight:700;letter-spacing:-.5px;color:#111}
+.good-at-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 10px}
+.good-at-list li{display:flex}
+.good-at-chip{display:inline-block;padding:9px 18px;border:2px solid #ff859a;border-radius:999px;background:#fff;color:#111;font-size:17px;line-height:1.15;cursor:default;user-select:none;transition:transform .22s cubic-bezier(.2,.75,.3,1),background .2s,color .2s,box-shadow .22s}
+.good-at-chip:hover{transform:translateY(-3px) scale(1.04);background:#ff859a;color:#fff;box-shadow:0 5px 0 #ee97ab88}
+
+@media(min-width:1025px){
+  .skills{gap:16px}
+  .skills .skills-grid{margin-top:0;height:215px;max-height:215px;min-height:0;padding:20px 20px}
+  .skills .skill img{width:92px;height:92px}
+  .good-at{margin:0}
+  .ui-overview .description{order:0;font-size:23px;margin:0}
+}
+@media(max-width:1024px){
+  .good-at{border:12px solid #ee97ab;border-radius:30px;background:#ffffffcc;box-shadow:0 5px 5px #0004;padding:24px 16px 26px}
+  .good-at h2{font-size:24px}
+  .good-at-chip{font-size:15px;padding:8px 14px}
+}
+html[data-theme=dark] .good-at{background:#2e242f;color:#fff1f5}
+html[data-theme=dark] .good-at h2{color:#fff1f5}
+html[data-theme=dark] .good-at-chip{background:transparent;color:#fff1f5}
+html[data-theme=dark] .good-at-chip:hover{background:#ff859a;color:#fff}
+@media(prefers-reduced-motion:reduce){.good-at-chip{transition:none}.good-at-chip:hover{transform:none}}
+
+/* ---------- UI/Web Design · portada ZAPS ---------- */
+.project-card .cover img.contain-cover{object-fit:contain;padding:8%;background:#fff}
+html[data-theme=dark] .project-card .cover img.contain-cover{background:#2e242f}
+
+/* ---------- Marcos de dispositivo (ZAPS) ---------- */
+.detail-gallery.device-gallery{display:flex;flex-direction:column;align-items:center;gap:46px;padding:34px 30px 46px}
+.device{margin:0;display:flex;flex-direction:column;align-items:center;flex:none}
+.device-screen{position:relative;overflow:hidden;background:#fff}
+.device-screen video,.device-screen img{display:block;width:100%;height:auto}
+.device-phone .device-screen video,.device-phone .device-screen img,.device-phone .device-screen button{height:100%;object-fit:cover;object-position:top center}
+.device-screen button{display:block;width:100%;height:100%;padding:0;border:0;background:none;cursor:zoom-in}
+
+/* Portátil */
+.device-laptop{width:min(100%,760px)}
+.laptop-lid{position:relative;width:100%;padding:3.2% 3.2% 3.6%;background:#1d1b20;border-radius:18px 18px 6px 6px;box-shadow:0 0 0 2px #3a363d inset,0 10px 24px #0003}
+.laptop-camera{position:absolute;top:1.2%;left:50%;width:7px;height:7px;margin-left:-3.5px;border-radius:50%;background:#46424a}
+.device-laptop .device-screen{border-radius:3px}
+.laptop-base{position:relative;width:116%;height:16px;margin-top:-1px;background:linear-gradient(#d9d6dc,#a9a5ad);border-radius:2px 2px 14px 14px;box-shadow:0 8px 14px #0003}
+.laptop-base::before{content:"";position:absolute;top:0;left:50%;width:15%;height:6px;transform:translateX(-50%);background:#bdb9c1;border-radius:0 0 8px 8px}
+
+/* Móvil */
+.device-row{display:flex;justify-content:center;align-items:flex-start;gap:44px;flex-wrap:wrap;width:100%}
+.device-phone{width:250px}
+.phone-shell{position:relative;width:100%;padding:11px;background:#1d1b20;border-radius:44px;box-shadow:0 0 0 2px #3a363d inset,0 12px 26px #0003}
+.phone-island{position:absolute;top:18px;left:50%;z-index:2;width:28%;height:17px;transform:translateX(-50%);background:#1d1b20;border-radius:20px}
+.device-phone .device-screen{aspect-ratio:464/832;border-radius:34px}
+.device-phone .device-screen img{object-position:top center}
+
+/* Enlace a la web */
+.device-site-link{display:inline-flex;flex-direction:column;align-items:center;gap:4px;padding:14px 30px;border:2px solid #ff859a;border-radius:999px;color:#111;background:#fff;text-decoration:none;font-size:20px;font-weight:700;transition:transform .2s,background .2s,color .2s}
+.device-site-link span{font-size:13px;font-weight:400;opacity:.75}
+.device-site-link:hover,.device-site-link:focus-visible{background:#ff859a;color:#fff;transform:translateY(-2px)}
+.detail-link{display:inline-block}
+html[data-theme=dark] .device-site-link{background:transparent;color:#fff1f5}
+
+@media(max-width:1024px){
+  .detail-gallery.device-gallery{padding:22px 10px 30px;gap:32px}
+  .device-row{gap:18px;flex-wrap:nowrap}
+  .device-phone{width:min(46%,220px)}
+  .phone-shell{padding:7px;border-radius:30px}
+  .phone-island{top:12px;height:13px}
+  .device-phone .device-screen{border-radius:24px}
+  .laptop-lid{border-radius:12px 12px 4px 4px}
+  .laptop-base{height:10px;width:112%}
+}
+
+/* ---------- Formulario de contacto ---------- */
+.form-status{margin:8px 0 0;font-size:19px;line-height:1.35;min-height:1em}
+.form-status.ok{color:#1f7a45;font-weight:700}
+.form-status.error{color:#b3261e}
+.form-status.error a{color:inherit;font-weight:700}
+.contact-form button[disabled]{opacity:.6;cursor:progress}
+html[data-theme=dark] .form-status.ok{color:#8fe0ad}
+html[data-theme=dark] .form-status.error{color:#ffb4ab}
