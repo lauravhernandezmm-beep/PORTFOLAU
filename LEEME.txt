@@ -9,15 +9,20 @@ Las imágenes, fuentes y vídeos están incluidos y pueden verse sin internet.
 Para enviar mensajes, abrir Instagram o usar WhatsApp sí necesitas internet.
 
 ACTIVAR LOS MENSAJES DE CONTACTO (LAURA)
-El formulario usa FormSubmit para enviar mensajes a lauravhernandezmm@gmail.com.
-1. Abre la sección Contact y envía un mensaje de prueba con tu email.
-2. En la nueva pestaña, completa los pasos de comprobación del servicio si aparecen.
-3. Revisa la bandeja de entrada y spam de lauravhernandezmm@gmail.com.
-4. Abre el correo de FormSubmit y confirma la dirección con el botón de activación.
-5. Envía otro mensaje y comprueba que lo recibes. Hasta activar la dirección, el envío a tu bandeja no está verificado.
-El formulario no abre la aplicación de correo del visitante; realiza un envío a FormSubmit.
-La confirmación se abre en una nueva pestaña para conservar el portfolio local abierto.
-No se necesita una base de datos ni se incluyen contraseñas o claves privadas.
+El formulario ahora envía el mensaje sin salir de la página y muestra "¡Mensaje enviado!" o un aviso de error.
+Si algo falla, el aviso ofrece un enlace para escribirte directamente por correo, así ningún mensaje se pierde.
+La configuración está en el archivo form-config.js.
+
+OPCIÓN RECOMENDADA (más fiable): Web3Forms
+1. Entra en https://web3forms.com, escribe lauravhernandezmm@gmail.com y pulsa "Create Access Key".
+2. Te llegará un correo con tu Access Key (revisa spam).
+3. Abre form-config.js con un editor de texto y pega la clave entre las comillas de web3formsKey.
+4. Sube los archivos a GitHub y envía un mensaje de prueba desde la web publicada.
+
+SIN CLAVE: FormSubmit (como antes)
+Si web3formsKey está vacío, se usa FormSubmit. FormSubmit pide activar la dirección otra vez cuando la web cambia de dominio
+(por ejemplo, al pasar a GitHub Pages). Envía un mensaje de prueba desde la web publicada, busca en spam el correo
+de FormSubmit y pulsa el botón de activación.
 
 DIFERENCIAS ENTRE ESCRITORIO Y MÓVIL
 Escritorio: páginas ajustadas a pantalla y galerías horizontales.
@@ -64,8 +69,13 @@ Textos completos de las fichas en inglés y español, según PROMPT PORTFOLIO.
 Domination: mockups, presentación original y 7 fotos del proceso.
 Cartelería: fichas por cartel, mockups, moodboard de Stay High y nueva imagen de Scary Movie. Bauhaus enlaza con la memoria; su apartado de proceso muestra los bocetos y desarrollo documentados en ella.
 Campañas: menú con Sabadell x San Isidro y Madrid merece mais dias. Presentaciones completas, cartelería y enlaces cruzados con diseño.
-Carl: 8 piezas seleccionadas entre pantallas y sistema; memoria completa descargable.
 Revistas: reportaje Ai Weiwei, memoria Bauhaus y Florario. Florario separa publicación final, presentación, memoria y proceso.
 Ensayos: lectura completa y descarga de los dos PDF.
 Edición de vídeo retirada por indicación del documento.
 Los PDF de mayor tamaño se han optimizado para consulta en pantalla, conservando todas sus páginas. Los originales siguen en el ZIP aportado.
+
+ACTUALIZACIÓN DICIEMBRE 2026
+Skills: nuevo recuadro "I'm good at… / Se me da bien…" con 12 apartados en forma de botón (solo decorativos, con animación al pasar el ratón), traducidos a inglés y español.
+Layouts: se elimina Carl el Mazmorrero y el apartado pasa a llamarse UI/Web design (Diseño UI/Web). Dentro está ZAPS — Sneaker Collection Tracker, con capturas y vídeos en marcos de móvil y de ordenador, y enlace directo a la web.
+Para añadir el segundo proyecto de UI/Web design: añadir su clave en la lista ['zaps'] de main.js (página project/ui) y sus textos en project-content.js.
+Los estilos nuevos están en updates-2026-12.css.
